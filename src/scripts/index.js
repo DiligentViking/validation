@@ -1,3 +1,5 @@
+import '../styles/index.css';
+
 const validator = document.querySelector('.validator');
 const email = validator.querySelector('#email');
 const country = validator.querySelector('#country');
